@@ -29,9 +29,7 @@ We are looking for talented phd/master students, research assistants, interns, a
 - One paper is submitted to ***Science***.
 - One paper is submitted to ***Nature Communications***.
 - Three papers are submitted to ***CVPR***.
-- One paper is submitted to ***ACL***.
-- Two papers are submitted to ***ICLR***.
-- Five papers are submitted to ***AAAI***.
+- **Dec. 02, 2026**: One paper is accepted by ***AAAI***.
 - **Jun. 22, 2026**: The work of MRRS is selected as ***Cover Article*** by Nature Sensors.
 - **May. 01, 2026**: One paper is accepted by ***ICML***.
 - **Apr. 02, 2026**: One paper is accepted by ***AFM***.
